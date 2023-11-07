@@ -1,4 +1,4 @@
-Welcome to the TOSAddon-public wiki!
+雑に書いていく。基本的に自分用
 
 インベントリとかに持ってるアイテムのクラスIDとかを取得するコード。他にも色々取れるよ。
 ```
@@ -24,3 +24,20 @@ function get_id(frame)
 end
 ```
 
+フレームの子要素を全て取得するコード。テーブルに入れてプリント
+```
+function child_name()
+ local frame = ui.GetFrame("status")
+    local statusGbox = GET_CHILD_RECURSIVELY(frame, "internalstatusBox")
+    local childNames = {}
+    local childCount = statusGbox:GetChildCount()
+    for i = 0, childCount - 1 do
+        local child = statusGbox:GetChildByIndex(i)
+        table.insert(childNames, child:GetName())
+    end
+
+    for i, name in ipairs(childNames) do
+        print(name)
+    end
+end
+```
