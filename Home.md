@@ -56,3 +56,21 @@ for i = 1, 3 do
     print(tostring(obj[propValue]))
 end
 ```
+
+装備スロットのスロット名とインデックスが取れる
+```
+function child_name()
+    local equipItemList = session.GetEquipItemList();
+    local cnt = equipItemList:Count();
+    local count = 0
+
+    for i = 0, cnt - 1 do
+        local equipItem = equipItemList:GetEquipItemByIndex(i);
+        local spotName = item.GetEquipSpotName(equipItem.equipSpot);
+        local iesid = tostring(equipItem:GetIESID())
+        local itemtype = equipItem.type;
+        local iteminfo = session.GetEquipItemByType(itemtype);
+        print(tostring(spotName) .. ":" .. i)
+    end
+end
+```
