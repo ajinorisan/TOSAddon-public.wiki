@@ -74,3 +74,14 @@ function child_name()
     end
 end
 ```
+
+```
+if tostring(GET_REQ_TOOLTIP(obj)) == "헤어 코스튬1" or "헤어 코스튬" or
+            "@dicID_^*$ITEM_20151224_008698$*^" and tostring(ctrl:GetName()) == "Hairslot1" then
+
+elseif tostring(GET_REQ_TOOLTIP(obj)) == "헤어 코스튬2" or "@dicID_^*$ITEM_20151224_008699$*^" and
+            tostring(ctrl:GetName()) == "Hairslot2" then
+
+elseif tostring(GET_REQ_TOOLTIP(obj)) == "헤어 코스튬3" or "@dicID_^*$ITEM_20151224_008700$*^" and
+            tostring(ctrl:GetName()) == "Hairslot3" then
+```
