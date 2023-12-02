@@ -82,3 +82,14 @@ IESIDからIESを取得してClassIDとかClassNameとか取得
     obj = GetIES(obj);--IESIDからIESを取得
     print(tostring(obj.ClassID))--ClassIDを取得
 ```
+OBJからIMAGEを取得してボタンにしちゃうコード
+```
+ local btn = frame:CreateOrGetControl("button", "pet_btn", 0, 0, 30, 25)
+        AUTO_CAST(btn)
+        btn:SetSkinName("None")
+ local summonedPet = session.pet.GetSummonedPet();
+ local obj = summonedPet:GetObject();
+        local classid = GetIES(obj);
+        local imageName = GET_ITEM_ICON_IMAGE(classid);
+        btn:SetText("{img " .. imageName .. " 25 25}")
+```
