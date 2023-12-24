@@ -93,3 +93,22 @@ OBJからIMAGEを取得してボタンにしちゃうコード
         local imageName = GET_ITEM_ICON_IMAGE(classid);
         btn:SetText("{img " .. imageName .. " 25 25}")
 ```
+
+Image取得第2
+```
+ local equipItemList = session.GetEquipItemList();
+    local cnt = equipItemList:Count();
+    local count = 0
+
+    for i = 0, cnt - 1 do
+        local equipItem = equipItemList:GetEquipItemByIndex(i);
+        local spotName = item.GetEquipSpotName(equipItem.equipSpot);
+        local iesid = tostring(equipItem:GetIESID())
+        local itemtype = equipItem.type;--=ClassID
+        local iteminfo = session.GetEquipItemByType(itemtype);
+        local itemCls = GetClassByType('Item', itemtype)
+        print(tostring(itemCls))
+        local iconImg = GET_ITEM_ICON_IMAGE(itemCls, 'Icon')
+        print(tostring(iconImg))
+end
+```
