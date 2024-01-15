@@ -81,6 +81,12 @@ IESIDからIESを取得してClassIDとかClassNameとか取得
     local obj = summonedPet:GetObject();
     obj = GetIES(obj);--IESIDからIESを取得
     print(tostring(obj.ClassID))--ClassIDを取得
+
+--こっちの方が汎用性高そう
+local item = session.GetInvItemByGuid(iesid);
+        local itemobj = GetIES(item:GetObject());
+        local classid = itemobj.ClassID
+        local classname = itemobj.ClassName
 ```
 OBJからIMAGEを取得してボタンにしちゃうコード
 ```
