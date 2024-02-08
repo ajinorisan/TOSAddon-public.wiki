@@ -1,5 +1,8 @@
 雑に書いていく。基本的に自分用
 
+データベース
+https://gihyeonofsoul.com/
+
 インベントリとかに持ってるアイテムのクラスIDとかを取得するコード。他にも色々取れるよ。
 ```
 function runupdate()
