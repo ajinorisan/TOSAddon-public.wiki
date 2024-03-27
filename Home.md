@@ -91,7 +91,7 @@ local item = session.GetInvItemByGuid(iesid);
         local classid = itemobj.ClassID
         local classname = itemobj.ClassName
 
---これが一番簡単やった
+--これが一番簡単やった。でも結局ログインキャラが持ってないとnilになる。
 local itemObj = GetObjectByGuid(g.settings[character.name].SHIRT.iesid)
 ```
 OBJからIMAGEを取得してボタンにしちゃうコード
