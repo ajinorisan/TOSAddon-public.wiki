@@ -90,6 +90,9 @@ local item = session.GetInvItemByGuid(iesid);
         local itemobj = GetIES(item:GetObject());
         local classid = itemobj.ClassID
         local classname = itemobj.ClassName
+
+--これが一番簡単やった
+local itemObj = GetObjectByGuid(g.settings[character.name].SHIRT.iesid)
 ```
 OBJからIMAGEを取得してボタンにしちゃうコード
 ```
