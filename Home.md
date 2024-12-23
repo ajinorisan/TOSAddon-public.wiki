@@ -124,3 +124,24 @@ Image取得第2
         print(tostring(iconImg))
 end
 ```
+
+addonsにフォルダーがあるか無いか監視してなければ作成。アドオン導入時の1回だけ動く
+```
+function g.mkdir_new_folder()
+    local folder_path = string.format("../addons/%s", addonNameLower)
+    local file_path = string.format("../addons/%s/mkdir.txt", addonNameLower)
+    local file = io.open(file_path, "r")
+    if not file then
+        os.execute('mkdir "' .. folder_path .. '"')
+        file = io.open(file_path, "w")
+        if file then
+            file:write("A new file has been created")
+            file:close()
+        end
+    else
+        file:close()
+    end
+end
+g.mkdir_new_folder()
+```
+
