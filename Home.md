@@ -145,3 +145,12 @@ end
 g.mkdir_new_folder()
 ```
 
+アドオンタイマー
+```
+ local timer = frame:CreateOrGetControl("timer", "addontimer", 0, 0);
+        AUTO_CAST(timer)
+        timer:SetUpdateScript("NOCHECK_MONITOR_MONB");
+        timer:Start(0.1);
+
+  timer:Stop();
+```
