@@ -3,6 +3,15 @@
 データベース
 https://gihyeonofsoul.com/
 
+アイテムの名前取得色々
+```
+local item = session.GetInvItemByType(classid)
+local obj = GetIES(use_item:GetObject())
+dic.getTranslatedStr(obj.Name)--[イベント] チャレンジモード：[Lv.520] 分裂特異点入場券(1回)
+obj.Name--@dicID_^*$ETC_20241111_076791$*^
+obj.ClassName--ChallengeExpertModeCountUp_Ev_1
+```
+
 インベントリとかに持ってるアイテムのクラスIDとかを取得するコード。他にも色々取れるよ。
 ```
 function runupdate()
