@@ -3,6 +3,10 @@
 データベース
 https://gihyeonofsoul.com/
 
+function SET_MONB_ALWAYS_VISIBLE(handle, enable)
+    session.ui.SetAlwaysVisible(handle, enable);
+end
+
 アイテムの名前取得色々
 ```
 local item = session.GetInvItemByType(classid)
