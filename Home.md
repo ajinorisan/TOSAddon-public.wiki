@@ -3,6 +3,8 @@
 データベース
 https://gihyeonofsoul.com/
 
+SendAddOnMsg
+
 function SET_MONB_ALWAYS_VISIBLE(handle, enable)
     session.ui.SetAlwaysVisible(handle, enable);
 end
