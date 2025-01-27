@@ -9,6 +9,12 @@ function SET_MONB_ALWAYS_VISIBLE(handle, enable)
     session.ui.SetAlwaysVisible(handle, enable);
 end
 
+function GET_RADIOBTN_NUMBER(radioBtn)
+	radioBtn = tolua.cast(radioBtn, "ui::CRadioButton");
+	radioBtn = radioBtn:GetSelectedButton();
+	return AtoI_N(radioBtn:GetName(), string.len(radioBtn:GetName()) - 1);
+end
+
 アイテムの名前取得色々
 ```
 local item = session.GetInvItemByType(classid)
