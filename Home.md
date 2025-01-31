@@ -5,6 +5,9 @@ https://gihyeonofsoul.com/
 
 SendAddOnMsg
 
+iesidからobj取れるんか？
+local itemobj = GetObjectByGuid(itemGUID);
+
 function SET_MONB_ALWAYS_VISIBLE(handle, enable)
     session.ui.SetAlwaysVisible(handle, enable);
 end
