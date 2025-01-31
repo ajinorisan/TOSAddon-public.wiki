@@ -5,6 +5,8 @@ https://gihyeonofsoul.com/
 
 SendAddOnMsg
 
+local pclist = session.GetLayerPCList();
+
 iesidからobj取れるんか？
 local itemobj = GetObjectByGuid(itemGUID);
 
