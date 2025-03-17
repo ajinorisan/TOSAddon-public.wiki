@@ -3,6 +3,13 @@
 データベース
 https://gihyeonofsoul.com/
 
+[[    レベル0の開きロングカッコ
+]]    レベル0の閉じロングカッコ
+[=[    レベル1の開きロングカッコ
+]=]    レベル1の閉じロングカッコ
+[===[ レベル3の開きロングカッコ
+]===] レベル3の閉じロングカッコ
+
 SendAddOnMsg
 
 local pclist = session.GetLayerPCList();
