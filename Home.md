@@ -10,6 +10,9 @@ https://gihyeonofsoul.com/
 [===[ レベル3の開きロングカッコ
 ]===] レベル3の閉じロングカッコ
 
+現在のフレームの幅が取れる。
+ui.GetRatioWidth()
+
 SendAddOnMsg
 
 local pclist = session.GetLayerPCList();
