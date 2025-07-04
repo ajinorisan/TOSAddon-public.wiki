@@ -13,6 +13,8 @@ https://gihyeonofsoul.com/
 現在のフレームの幅が取れる。
 ui.GetRatioWidth()
 
+quickslot.RequestSave()--クイックスロットの現状を固定するコード。長年の悩みが消えた
+
 SendAddOnMsg
 
 local pclist = session.GetLayerPCList();
