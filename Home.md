@@ -15,6 +15,8 @@ ui.GetRatioWidth()
 
 quickslot.RequestSave()--クイックスロットの現状を固定するコード。長年の悩みが消えた
 
+keyboard.IsKeyDown("Z")--まじでとれる？
+
 SendAddOnMsg
 
 local pclist = session.GetLayerPCList();
